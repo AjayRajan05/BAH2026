@@ -1,0 +1,4 @@
+case_id,module,benchmark_type,metric,value,units,threshold,pass,notes
+DT-Pune_Catchment-001,Routing,current-code-rerun,max_flood_depth_m,0.066778,m,5.0,true,Engine: Python_LocalInertial
+DT-Pune_Catchment-001,HumanRisk,independent_reference,unsafe_cell_fraction,0.0,fraction,1.0,true,HydroPol2D flag=3 classifier output.
+DT-Pune_Catchment-001,MassBalance,exact,relative_error_pct,0.0,%,5.0,true,Rainfall volume vs infiltration + storage + outflow.

@@ -1,0 +1,2 @@
+case_id,module,status,primary_reason,mass_balance_pass,benchmark_pass,nan_check_pass,report_ready,reviewer,date_utc
+DT-Pune_Catchment-001,DigitalTwin_Pipeline,pass,Routing mass balance within 5% and no NaN flood cells.,true,true,true,true,digital_twin_auto,2026-07-01

@@ -1,0 +1,2 @@
+case_id,control_volume,time_start_s,time_end_s,initial_storage,inflow,outflow,source,sink,final_storage,residual,relative_error_pct,units,notes
+DT-Pune_Catchment-001,Pune_Catchment_Surface,0.0,21600.0,0.0,362387.590628,41290.792527,0.0,102788.192395,218308.605706,0.0,0.0,m3,Rainfall-runoff bookkeeping for digital twin routing step.
